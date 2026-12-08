@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e9edf2;
+    color: #333;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Bandeau sombre : nom à gauche, photo à droite */
+.entete {
+    background-color: #1f3a5f;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 14px;
+}
+
+.nom {
+    font-weight: bold;
+    font-size: 14px;
+    margin: 0 0 6px;
+}
+
+.entete h1 {
+    font-size: 20px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.photo {
+    width: 110px !important;
+    height: 135px !important;
+    max-width: 110px;
+    object-fit: cover;
+    border: 2px solid white;
+    flex-shrink: 0;
+}
+
+.coordonnees {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+    padding: 12px 14px;
+    font-size: 15px;
+}
+
+/* Deux colonnes côte à côte */
+.contenu {
+    display: grid !important;
+    grid-template-columns: 2fr 1fr;
+    gap: 12px;
+    align-items: start;
+    padding: 0 10px 16px;
+}
+
+.gauche,
+.droite {
+    min-width: 0;
+}
+
+h2 {
+    color: #1f3a5f;
+    font-size: 18px;
+    margin: 16px 0 8px;
+    padding-bottom: 4px;
+    border-bottom: 2px solid #1f3a5f;
+}
+
+.carte {
+    background-color: white;
+    border-radius: 6px;
+    padding: 10px 12px;
+    font-size: 15px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    overflow-wrap:break-word;
+}
+
+.carte h3 {
+    font-size: 16px;
+    margin: 0 0 6px;
+}
+
+.carte p {
+    margin: 0 0 8px;
+}
+
+.outils {
+    font-style: italic;
+    color: #666;
+}
+
+ul {
+    padding-left: 18px;
+    margin: 0;
+}
+
+footer {
+    text-align: center;
+    padding: 14px;
+    color: #666;
+    font-size: 14px;
+}
+.contenu {
+    grid-template-columns: 1.6fr 1fr !important;
+}
+
+.droite .carte {
+    font-size: 14px;
+}
