@@ -114,3 +114,15 @@ footer {
 .droite .carte {
     font-size: 14px;
 }
+strong {
+    color: #1f3a5f;
+}
+
+.niveau {
+    color: #8a5a00;
+    font-style: italic;
+}
+
+.contenu {
+    grid-template-columns: 1fr 1fr !important;
+}
